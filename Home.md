@@ -1,5 +1,3 @@
-# Implementation
-This documents how the layer identification process works
 # Training
 The training function uses a set of images to train a Gaussian Mixture Model (GMM) on what different layer thicknesses look like. 
 
